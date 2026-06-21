@@ -1,0 +1,23 @@
+# Data — 竞赛数据请按 README 自行下载，勿入库
+data/
+*.csv
+!sample_submission_example.csv
+
+# 产物
+submission.csv
+figures/
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
